@@ -1,0 +1,61 @@
+# =====================================
+# Node.js
+# =====================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Enviroment Variables (VERY IMPORTANT)
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+
+# Logs
+logs/
+*.log
+logs/*.log
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+
+# Build files
+dist/
+build/
+.tmp/
+temp/
+
+# Coverage reports
+coverage/
+
+# Cache
+.cache/
+.vscode/
+.idea/
+*.swp
+
+# Uploads folder (if you store images locally)
+uploads/
+public/uploads/
+
+# MongoDB local database files (if any)
+*.lock
+*.pid
+
+# pm2 logs
+.pnpm-store/
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# TypeScript build (if using)
+*.tsbuildinfo
+
+# Misc
+.env.*
+*.local
